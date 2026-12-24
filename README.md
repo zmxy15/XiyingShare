@@ -1,36 +1,57 @@
-# 开源软件工具分享
+<div align="center">
 
-![开源软件工具分享](showcase.png)
+<img src="showcase.png" alt="开源软件工具分享" width="100%">
 
-> 搜集整理全网热门、好用的开源软件工具分享给大家，覆盖电脑、手机等日常场景，全部免费、开源，点开就能用。
+# ✨ 开源软件工具分享
 
-## 精选推荐
+**搜集整理全网热门、好用的开源软件工具，分享给大家**
 
-| 软件 | 用途 | 官方仓库 |
+全部免费 · 开源 · 没广告 · 点开就能用
+
+![免费](https://img.shields.io/badge/免费-开源-brightgreen) ![持续更新](https://img.shields.io/badge/持续-更新-blue) ![夕影分享](https://img.shields.io/badge/夕影-分享-yellow)
+
+</div>
+
+---
+
+## 🌟 精选推荐
+
+| 软件 | 干什么用 | 官方下载 |
 |---|---|---|
-| OpenShot | 免费视频剪辑，拖拽剪片、加字幕配音乐 | https://github.com/OpenShot/openshot-qt |
-| Focalboard | 待办看板，事情排成三列拖来拖去 | https://github.com/mattermost/focalboard |
-| PDF Arranger | PDF 删页、换顺序、合并 | https://github.com/pdfarranger/pdfarranger |
-| Strawberry | 本地音乐播放器，歌单歌词封面齐全 | https://github.com/strawberrymusicplayer/strawberry |
-| Celluloid | 简洁视频播放器，拖进来就播 | https://github.com/celluloid-player/celluloid |
-| BoxPlayer | 媒体库播放，追剧看片整理海报墙 | https://github.com/gaozhangmin/boxplayer |
-| Foliate | 电子书阅读器 | https://github.com/johnfactotum/foliate |
-| Organic Maps | 离线地图导航 | https://github.com/organicmaps/organicmaps |
-| Excalidraw | 手绘风流程图、白板 | https://github.com/excalidraw/excalidraw |
-| AntennaPod | 播客播放器 | https://github.com/AntennaPod/AntennaPod |
-| RawTherapee | 免费修图，照片调色 | https://github.com/Beep6581/RawTherapee |
+| 🎬 **OpenShot** | 免费剪视频，拖拽剪片、加字幕配音乐 | [官方仓库](https://github.com/OpenShot/openshot-qt) |
+| 📌 **Focalboard** | 待办看板，事情排成三列拖来拖去 | [官方仓库](https://github.com/mattermost/focalboard) |
+| 📄 **PDF Arranger** | PDF 删页、换顺序、合并 | [官方仓库](https://github.com/pdfarranger/pdfarranger) |
+| 🎵 **Strawberry** | 本地音乐播放，歌单歌词封面齐全 | [官方仓库](https://github.com/strawberrymusicplayer/strawberry) |
+| ▶️ **Celluloid** | 简洁视频播放，拖进来就播 | [官方仓库](https://github.com/celluloid-player/celluloid) |
+| 🖼️ **nomacs** | 看图神器，一整墙缩略图挑照片 | [官方仓库](https://github.com/nomacs/nomacs) |
+| 📚 **Foliate** | 电子书阅读，书架整整齐齐 | [官方仓库](https://github.com/johnfactotum/foliate) |
+| 🗺️ **Organic Maps** | 离线地图，没信号也能导航 | [官方仓库](https://github.com/organicmaps/organicmaps) |
+| ✏️ **Excalidraw** | 手绘风流程图、白板 | [官方仓库](https://github.com/excalidraw/excalidraw) |
+| 🎧 **AntennaPod** | 播客播放，更新自动到 | [官方仓库](https://github.com/AntennaPod/AntennaPod) |
+| 📷 **RawTherapee** | 免费修图，废片也能救回来 | [官方仓库](https://github.com/Beep6581/RawTherapee) |
+| 🍿 **BoxPlayer** | 媒体库播放，追剧海报墙 | [官方仓库](https://github.com/gaozhangmin/boxplayer) |
 
-## 说明
+---
 
-- 本仓库只做开源软件的介绍与官方链接整理，不提供任何破解、盗版资源。
-- 下载请认准各软件官方仓库的 Releases 页面。
-- 持续更新，欢迎收藏。
+## 🗂️ 按用途找
 
-## 分类
+- **🎬 视频**：OpenShot / Celluloid / BoxPlayer
+- **🎵 音乐**：Strawberry / AntennaPod
+- **📚 阅读**：Foliate / nomacs
+- **🗺️ 出行**：Organic Maps
+- **🛠️ 效率**：Focalboard / PDF Arranger / Excalidraw
+- **📷 修图**：RawTherapee
 
-- 🎬 视频：OpenShot / Celluloid / BoxPlayer
-- 🎵 音乐：Strawberry / AntennaPod
-- 📚 阅读：Foliate
-- 🗺️ 出行：Organic Maps
-- 🛠️ 效率：Focalboard / PDF Arranger / Excalidraw
-- 📷 修图：RawTherapee
+---
+
+## 📌 说明
+
+> 本仓库只做开源软件的介绍与官方链接整理，不提供任何破解、盗版资源。
+> 下载请认准各软件官方仓库的 **Releases** 页面。
+> 持续更新，欢迎点个 ⭐ 收藏。
+
+<div align="center">
+
+**夕影分享 · 好用的免费工具，持续更新中**
+
+</div>
