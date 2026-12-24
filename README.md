@@ -22,6 +22,7 @@
 
 | 头条标题 | 软件简介 | 公众号口令 | 头条原文跳转链接 |
 |---|---|---|---|
+| 手机写代码的炸裂了，DSH Go离大谱！ | DeepSeek Harness安卓手机端，手机上聊需求、看代码、改东西 | 9834 | [原文](https://www.toutiao.com/w/1885433745137864/) |
 | 这下载器太绝了！抖音下载器 | 安卓粘贴链接解析下载视频，选画质、存原声封面、图集批量保存 | 9835 | [原文](https://www.toutiao.com/w/1885430293274628/) |
 
 <div align="center">
@@ -34,6 +35,7 @@
 
 | 软件 | 干什么用 | 官方下载 |
 |---|---|---|
+| 手机写代码的炸裂了，DSH Go离大谱！ | DeepSeek Harness安卓手机端，手机上聊需求、看代码、改东西 | 9834 | [原文](https://www.toutiao.com/w/1885433745137864/) |
 | 🎬 **OpenShot** | 免费剪视频，拖拽剪片、加字幕配音乐 | [官方仓库](https://github.com/OpenShot/openshot-qt) |
 | 📌 **Focalboard** | 待办看板，事情排成三列拖来拖去 | [官方仓库](https://github.com/mattermost/focalboard) |
 | 📄 **PDF Arranger** | PDF 删页、换顺序、合并 | [官方仓库](https://github.com/pdfarranger/pdfarranger) |
